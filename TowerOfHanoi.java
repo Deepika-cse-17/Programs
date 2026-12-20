@@ -1,4 +1,4 @@
-class main{
+class TowerOfHanoi{
   public int towerOfHanoi(int n,int from , int to, int aux){
       if(n==1){
             return 1;
