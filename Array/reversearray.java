@@ -1,5 +1,5 @@
 // Reversing a group of array 
-class solution{
+class reversearray{
   public void reverseInGroups(int[] arr, int k)
   {
     for(int i = 0; i<arr.length;i++){

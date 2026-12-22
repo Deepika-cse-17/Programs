@@ -1,6 +1,4 @@
 
-//Name: DEEPIKA S
-//Reg no: 2117240020063
 import java.io.*;
 import java.net.*;
 class Server implements Runnable {

@@ -1,5 +1,4 @@
-//Name: DHEEPTHI K B 
-//Reg no: 2117240020085
+
 
 interface BankingService{
      public void deposit(double amount);
