@@ -1,6 +1,6 @@
 //Implement Upper Bound
 import java.util.Scanner;
-class upperBound {
+class UpperBound {
     int upperBound(int[] arr, int target) {
         // code here
         int low = 0;
