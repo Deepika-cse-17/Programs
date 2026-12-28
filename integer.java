@@ -1,3 +1,4 @@
+// check the given number is prime or not
 package integer;
 import java.util.*;
 public class integer {
